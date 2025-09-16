@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* pequenas customizações visuais */
+body {
+	@apply bg-gray-50 text-gray-800;
+}
+.slide-over-bg {
+	background: rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,22 @@
+[
+	{ "id": "L-001", "name": "Alice Santos", "company": "Beleza Fina", "email": "alice@beleza.com", "source": "Instagram", "score": 85, "status": "New" },
+	{ "id": "L-002", "name": "Bruno Lima", "company": "Corte&Retoque", "email": "bruno@corte.com", "source": "Referral", "score": 72, "status": "Contacted" },
+	{ "id": "L-003", "name": "Carlos Medeiros", "company": "Studio X", "email": "carlos@studiox.com", "source": "Website", "score": 90, "status": "New" },
+	{ "id": "L-004", "name": "Daniela Costa", "company": "HairLab", "email": "daniela@hairlab.com", "source": "Instagram", "score": 65, "status": "Qualified" },
+	{ "id": "L-005", "name": "Eduardo Rocha", "company": "Salão Alto", "email": "eduardo@alto.com", "source": "Facebook", "score": 50, "status": "Lost" },
+	{ "id": "L-006", "name": "Fabiana Reis", "company": "SpaBem", "email": "fabiana@spabem.com", "source": "Referral", "score": 78, "status": "Contacted" },
+	{ "id": "L-007", "name": "Gustavo N.", "company": "Urban Cuts", "email": "gustavo@urban.com", "source": "Website", "score": 82, "status": "New" },
+	{ "id": "L-008", "name": "Helena A.", "company": "Modern Hair", "email": "helena@modern.com", "source": "Instagram", "score": 95, "status": "Qualified" },
+	{ "id": "L-009", "name": "Igor S.", "company": "BarberPro", "email": "igor@barberpro.com", "source": "Referral", "score": 60, "status": "Contacted" },
+	{ "id": "L-010", "name": "Julia Martins", "company": "Cabelo & Cia", "email": "julia@cabcia.com", "source": "Website", "score": 88, "status": "New" },
+	{ "id": "L-011", "name": "Kleber P.", "company": "Elegance", "email": "kleber@elegance.com", "source": "Facebook", "score": 47, "status": "Lost" },
+	{ "id": "L-012", "name": "Laura V.", "company": "Bella", "email": "laura@bella.com", "source": "Instagram", "score": 92, "status": "Qualified" },
+	{ "id": "L-013", "name": "Marcos R.", "company": "Cut&Go", "email": "marcos@cutgo.com", "source": "Website", "score": 55, "status": "Contacted" },
+	{ "id": "L-014", "name": "Natalia B.", "company": "Glow", "email": "natalia@glow.com", "source": "Referral", "score": 76, "status": "New" },
+	{ "id": "L-015", "name": "Otavio L.", "company": "BarbExpert", "email": "otavio@barb.com", "source": "Instagram", "score": 80, "status": "Contacted" },
+	{ "id": "L-016", "name": "Patricia S.", "company": "HairWorks", "email": "patricia@hairworks.com", "source": "Website", "score": 63, "status": "Qualified" },
+	{ "id": "L-017", "name": "Quintino D.", "company": "TopCut", "email": "quintino@topcut.com", "source": "Referral", "score": 70, "status": "New" },
+	{ "id": "L-018", "name": "Rita M.", "company": "Salon One", "email": "rita@salonone.com", "source": "Facebook", "score": 58, "status": "Contacted" },
+	{ "id": "L-019", "name": "Sergio P.", "company": "Trim", "email": "sergio@trim.com", "source": "Website", "score": 84, "status": "New" },
+	{ "id": "L-020", "name": "Tania F.", "company": "CutiCool", "email": "tania@cuticool.com", "source": "Instagram", "score": 91, "status": "Qualified" }
+]
