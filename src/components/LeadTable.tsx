@@ -13,10 +13,10 @@ export const LeadTable: React.FC<Props> = ({ leads, onOpen }) => {
 			<table className="min-w-full">
 				<thead className="bg-gray-100">
 					<tr>
-						<th className="p-2 text-left">Nome</th>
-						<th className="p-2 text-left">Empresa</th>
+						<th className="p-2 text-left">Name</th>
+						<th className="p-2 text-left">Company</th>
 						<th className="p-2 text-left">Email</th>
-						<th className="p-2 text-left">Fonte</th>
+						<th className="p-2 text-left">Source</th>
 						<th className="p-2 text-center">Score</th>
 						<th className="p-2 text-center">Status</th>
 					</tr>

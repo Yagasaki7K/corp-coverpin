@@ -11,8 +11,8 @@ export const LeadRow: React.FC<Props> = ({ lead, onOpen }) => {
 		<tr className="hover:bg-gray-50 cursor-pointer" onClick={() => onOpen(lead)}>
 			<td className="p-2 border">{lead.name}</td>
 			<td className="p-2 border">{lead.company}</td>
-			<td className="p-2 border">
-				<a href={`mailto:${lead.email}`} onClick={(e) => e.stopPropagation()}>
+			<td className="p-2 border ">
+				<a className="text-blue-600 underline" href={`mailto:${lead.email}`} onClick={(e) => e.stopPropagation()}>
 					{lead.email}
 				</a>
 			</td>

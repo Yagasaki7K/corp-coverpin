@@ -21,7 +21,7 @@ export const LeadDetailPanel: React.FC<Props> = ({ lead, onClose, onSave, onConv
 	const handleSave = async () => {
 		if (!local) return;
 		if (!isValidEmail(local.email)) {
-			setError("Formato de email inválido.");
+			setError("Email format is invalid");
 			return;
 		}
 		setError(null);
@@ -35,7 +35,7 @@ export const LeadDetailPanel: React.FC<Props> = ({ lead, onClose, onSave, onConv
 			// eslint-disable-next-line @typescript-eslint/no-unused-vars
 		} catch (err) {
 			setLoading(false);
-			setError("Falha ao salvar. Tente novamente.");
+			setError("Failed to save lead. Please try again.");
 		}
 	};
 
@@ -65,7 +65,7 @@ export const LeadDetailPanel: React.FC<Props> = ({ lead, onClose, onSave, onConv
 
 				<div className="mt-4 space-y-4">
 					<div>
-						<label className="text-sm text-gray-600">Empresa</label>
+						<label className="text-sm text-gray-600">Company</label>
 						<div className="mt-1">{local?.company}</div>
 					</div>
 
@@ -96,13 +96,13 @@ export const LeadDetailPanel: React.FC<Props> = ({ lead, onClose, onSave, onConv
 
 					<div className="flex gap-2 mt-4">
 						<button onClick={handleSave} disabled={loading} className="px-4 py-2 bg-blue-600 text-white rounded">
-							{loading ? "Salvando..." : "Salvar"}
+							{loading ? "Saving..." : "Save"}
 						</button>
 						<button onClick={onClose} className="px-4 py-2 border rounded">
-							Cancelar
+							Cancel
 						</button>
 						<button onClick={handleConvert} className="ml-auto px-4 py-2 bg-green-600 text-white rounded">
-							Converter Lead
+							Convert to Lead
 						</button>
 					</div>
 				</div>

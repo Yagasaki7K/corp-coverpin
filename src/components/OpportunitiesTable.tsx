@@ -3,7 +3,7 @@ import type { Opportunity } from "../types";
 
 export const OpportunitiesTable: React.FC<{ opportunities: Opportunity[] }> = ({ opportunities }) => {
 	if (!opportunities.length) {
-		return <div className="p-4 text-gray-500">Nenhuma oportunidade criada.</div>;
+		return <div className="p-4 text-gray-500">No opportunities created</div>;
 	}
 
 	return (
@@ -12,8 +12,8 @@ export const OpportunitiesTable: React.FC<{ opportunities: Opportunity[] }> = ({
 				<thead className="bg-gray-100">
 					<tr>
 						<th className="p-2 text-left">ID</th>
-						<th className="p-2 text-left">Nome</th>
-						<th className="p-2 text-left">Conta</th>
+						<th className="p-2 text-left">Name</th>
+						<th className="p-2 text-left">Account</th>
 						<th className="p-2 text-left">Stage</th>
 						<th className="p-2 text-right">Amount</th>
 					</tr>
