@@ -1,69 +1,40 @@
-# React + TypeScript + Vite
+## Mini Seller Console - How to test locally
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+1. Copy the repository using the `git clone` method
+2. `bun install` to install the dependencies
+3. `bun dev` to run the server, which will open this URL: `http://localhost:5173` (Vite's default port).
+3. Test:
 
-Currently, two official plugins are available:
+* Search by name/company.
+* Filter by status.
+* Sort by score (toggle).
+* Clicking on a row opens the slide-over.
+* Edit email (test validation) and save.
+* Clicking *Convert Lead* creates an opportunity.
+* Reload the page: filters persist.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Is possible to see a demo version through [https://corp-coverpin.vercel.app/](https://corp-coverpin.vercel.app/)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Why use Bun instead of NPM?
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+* **Speed**: Bun is extremely fast at installing packages and running scripts, much faster than NPM or Yarn. * All-in-one: Includes a package manager, bundler, and runtime, reducing the need for multiple tools.
+* **Scripting Performance:** Scripts written in Node.js/JavaScript run faster thanks to Bun's optimized JavaScript engine.
+* **Simplicity:** Minimal configuration, fewer duplicate lock files (such as `package-lock.json` or `yarn.lock`).
+* **ESM Compatibility:** Native and modern support for ES modules, without the need for additional flags.
+* **Built-in TypeScript:** Native TypeScript support without the need for additional configuration.
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## Next Steps (Evolution Options)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* Implement optimistic updates with rollback on simulated error.
+* Add bulk actions (e.g., bulk status changes).
+* Add simple authentication (Firebase Auth).
+* Implement small metrics (conversion rate) and CSV export.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Technologies used
+- React/Vite
+- Typescript
+- ESLint
+- Tailwind
+- Javascript
