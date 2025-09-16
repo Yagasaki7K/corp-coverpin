@@ -13,7 +13,7 @@
 * Clicking *Convert Lead* creates an opportunity.
 * Reload the page: filters persist.
 
-Is possible to see a demo version through [https://corp-coverpin.vercel.app/](https://corp-coverpin.vercel.app/)
+Is possible to see a demo version through [https://corp-coverpin.vercel.app/](https://corp-coverpin.vercel.app/) without install dependencies and without clone the repository in your machine.
 
 ---
 
